@@ -1,0 +1,6 @@
+class: PlantScan
+table: plant_scan
+fields:
+  plantName: String
+  notes: String
+  scannedAt: DateTime
